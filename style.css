@@ -1,0 +1,44 @@
+:root {
+  --bg: #fdfcf9;
+  --fg: #1c1c1c;
+  --muted: #777;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #151515; --fg: #e6e4df; --muted: #8a8a8a; }
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 19px/1.6 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+main {
+  max-width: 36rem;
+  margin: 0 auto;
+  padding: 5rem 1.5rem 6rem;
+}
+
+a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+
+h1 { font-size: 1.35rem; font-weight: normal; margin: 0 0 3rem; }
+h1 a { text-decoration: none; }
+
+h2 { font-size: 1rem; font-weight: normal; font-style: italic; color: var(--muted); margin: 3rem 0 1rem; }
+
+ul { list-style: none; margin: 0; padding: 0; }
+li { margin: 0 0 1.1rem; }
+.note { color: var(--muted); font-size: 0.9rem; }
+
+/* Thought pages */
+article h1 { font-size: 1.6rem; line-height: 1.25; margin: 0 0 0.25rem; }
+article time { display: block; color: var(--muted); font-size: 0.9rem; margin-bottom: 2.5rem; }
+article h2 { font-style: normal; color: var(--fg); font-size: 1.1rem; margin: 2.25rem 0 0.5rem; }
+code, pre { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.82em; }
+pre { overflow-x: auto; }
+blockquote { margin: 1.5rem 0; padding-left: 1rem; border-left: 1px solid var(--muted); color: var(--muted); }
+.back { display: inline-block; margin-bottom: 3rem; color: var(--muted); text-decoration: none; }
